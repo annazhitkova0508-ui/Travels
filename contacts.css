@@ -1,0 +1,87 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color:  #ffffff;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:  #333;
+    color: #fff;
+    padding: 20px 0;
+}
+.logo{
+    width: 50px;
+}
+.menu-links{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.menu-item{
+    display: inline;
+    margin: 0px;
+}
+.menu-item-link{
+    color:white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+.contact-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  max-width: 600px;
+  width: 100%;
+}
+.form-label {
+  display: block;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+.form-input,
+.form-textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.form-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff6f61;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+.form-button:hover {
+  background-color: #e55a50;
+}
+.footer {
+    padding: 10px 0;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
